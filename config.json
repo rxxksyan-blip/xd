@@ -1,0 +1,9 @@
+{
+  "BOT_TOKEN": "8418006576:AAEJvtc1uX7Z_PLttQ18mzvW5AmJknkjSvU",
+  "MINI_APP_URL": "https://rxxksyan.github.io/web_app_mobla/",
+  "THREAD_ID": 347,
+  "CHAT_ID": -1003297001004,
+  "ADMIN_IDS": [6958755449],
+  "CONFIRM_COMMAND": "/confirm",
+  "SECRET_COMMAND": "/admin_setup"
+}

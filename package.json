@@ -1,0 +1,29 @@
+{
+  "name": "mobile-legends-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot для регистрации игроков Mobile Legends с Mini App формой",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "pm2:start": "pm2 start bot.js --name ml-bot",
+    "pm2:stop": "pm2 stop ml-bot",
+    "pm2:restart": "pm2 restart ml-bot",
+    "pm2:logs": "pm2 logs ml-bot",
+    "pm2:delete": "pm2 delete ml-bot"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "mobile-legends",
+    "mini-app",
+    "sqlite"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "better-sqlite3": "^9.2.2"
+  }
+}
